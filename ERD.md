@@ -1,7 +1,7 @@
 > Database는 관계형을 사용했으며, CRUD가 있는 Table과 사전에 미리 등록된 Metadata를 갖는 Table로 분리됩니다.<br>
 > 자세한 설명은 ERD 구조 밑에 첨부되어있습니다.
 
-![image](https://user-images.githubusercontent.com/45550607/164382476-85cb63cc-cedc-46ee-aa78-f0569962a4d8.png)
+![image](https://user-images.githubusercontent.com/45550607/164385806-09e49606-ad95-4f9f-aff0-e4d0d7522097.png)
 
 - CRUD Table
    - User : 서비스를 사용하는 사용자에 대한 정보입니다. user_id는 Oauth 데이터를 기반으로 합니다.
