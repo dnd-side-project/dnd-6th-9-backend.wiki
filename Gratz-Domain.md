@@ -11,7 +11,7 @@
 <br><br>
 
 ### Route 53 호스팅 영역 생성
-![image](https://user-images.githubusercontent.com/45550607/164686703-22f8eb36-f713-489b-b327-05112e4e3096.png)
+![image](https://user-images.githubusercontent.com/45550607/164689621-d6a33597-f523-42c4-8026-f7cb33b5de1e.png)
 - 현재 선택한 domain으로 호스팅 영역을 생성합니다.
 - 생성 당시에 나오는 `값/트래픽 라우팅 대상`을 활용할 것입니다.
 
