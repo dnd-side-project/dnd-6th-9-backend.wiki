@@ -55,9 +55,9 @@ echo 'backend build end'
 
 - database new create user : root로 접속한 후에 진행
   ```sql
-  create user '<new-user-name>@'%' identified by '<new-user-password>';
+  create user '<new-user-name>'@'%' identified by '<new-user-password>';
   grant all privileges on *.* to <new-user-name>@'%';
-  flush priviles;
+  flush privileges;
   exit;
   ```
 
